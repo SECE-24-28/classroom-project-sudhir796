@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f4;
+
+}
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+#image {
+    display: block;
+    margin: 0 auto;
+    width: 50%;
+    height: auto;
+}
+.p {
+    text-align: justify;
+    line-height: 1.6;
+}
+#foot {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 0.9em;
+    color: #777;
+}
